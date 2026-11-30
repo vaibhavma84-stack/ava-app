@@ -1,16 +1,45 @@
 {
  "administration": "Singapore",
- "fetched": "2026-11-23",
+ "fetched": "2026-11-30",
  "notices": [
+  {
+   "title": "PORT MARINE NOTICE NO. 153 OF 2026 - SCHEDULED MAINTENANCE FOR ICA SYSTEM (09 DEC 2026)",
+   "refNo": "PN 153/2026",
+   "docType": "Marine Notice",
+   "date": "2026-11-30",
+   "sourceUrl": "https://www.mpa.gov.sg/media-centre/details/port-marine-notice-no-153-of-2026-scheduled-maintenance-for-ica-system-09-dec-2026",
+   "docUrl": "https://www.mpa.gov.sg/api/media/0358859d-4be5-4dbe-9797-ed2d655c1490/pn26-153.pdf",
+   "file": "docs/singapore/PN-153-2026.pdf",
+   "bytes": 141267
+  },
+  {
+   "title": "PORT MARINE NOTICE NO. 152 OF 2026 - DEPLOYMENT AND DEMOBILISATION OF UNDERWATER NOISE SENSOR",
+   "refNo": "PN 152/2026",
+   "docType": "Marine Notice",
+   "date": "2026-11-25",
+   "sourceUrl": "https://www.mpa.gov.sg/media-centre/details/port-marine-notice-no-152-of-2026-deployment-and-demobilisation-of-underwater-noise-sensor",
+   "docUrl": "https://www.mpa.gov.sg/api/media/9652b1f2-5667-4381-beb7-b3ad917d5da6/pn26-152.pdf",
+   "file": "docs/singapore/PN-152-2026.pdf",
+   "bytes": 304582
+  },
+  {
+   "title": "PORT MARINE NOTICE NO. 151 OF 2026 - SOIL INVESTIGATION WORKS AT HARBOURFRONT CENTRE AREA",
+   "refNo": "PN 151/2026",
+   "docType": "Marine Notice",
+   "date": "2026-11-25",
+   "sourceUrl": "https://www.mpa.gov.sg/media-centre/details/port-marine-notice-no-151-of-2026-soil-investigation-works-at-harbourfront-centre-area",
+   "docUrl": "https://www.mpa.gov.sg/api/media/26e26a0f-bb9c-4223-8194-f6f952c6f2bd/pn26-151.pdf",
+   "file": "docs/singapore/PN-151-2026.pdf",
+   "bytes": 234746
+  },
   {
    "title": "PORT MARINE NOTICE NO. 150 OF 2026 - SUPPLY AND DELIVERY OF SAND AT CHANGI DEPOSITION AREA",
    "refNo": "PN 150/2026",
    "docType": "Marine Notice",
    "date": "2026-11-23",
    "sourceUrl": "https://www.mpa.gov.sg/media-centre/details/port-marine-notice-no-150-of-2026-supply-and-delivery-of-sand-at-changi-deposition-area",
-   "docUrl": "https://www.mpa.gov.sg/api/media/792823a4-fc1e-46fc-b76f-d4a2e6769e56/pn26-150.pdf",
-   "file": "docs/singapore/PN-150-2026.pdf",
-   "bytes": 410751
+   "docUrl": "https://www.mpa.gov.sg/api/media/170c6632-a8e4-4cca-81d3-b65871fd4d90/PN26-150.pdf",
+   "file": "docs/singapore/PN-150-2026.pdf"
   },
   {
    "title": "PORT MARINE NOTICE NO. 149 OF 2026 - CLEARING OF SEABED FOR PROPOSED WATERFRONT DEVELOPMENT",
@@ -19,8 +48,7 @@
    "date": "2026-11-23",
    "sourceUrl": "https://www.mpa.gov.sg/media-centre/details/port-marine-notice-no-149-of-2026-clearing-of-seabed-for-proposed-waterfront-development",
    "docUrl": "https://www.mpa.gov.sg/api/media/75f2b611-3ad5-4cb2-94bb-ee8a2ec08a95/pn26-149.pdf",
-   "file": "docs/singapore/PN-149-2026.pdf",
-   "bytes": 391807
+   "file": "docs/singapore/PN-149-2026.pdf"
   },
   {
    "title": "PORT MARINE NOTICE NO. 148 OF 2026 - RECTIFICATION OF FLOATING SEA BARRIER AT SENTOSA COVE",
@@ -29,8 +57,7 @@
    "date": "2026-11-23",
    "sourceUrl": "https://www.mpa.gov.sg/media-centre/details/port-marine-notice-no-148-of-2026-rectification-of-floating-sea-barrier-at-sentosa-cove",
    "docUrl": "https://www.mpa.gov.sg/api/media/d0d2c012-7993-4988-8b10-1e169e2b4b2c/pn26-148.pdf",
-   "file": "docs/singapore/PN-148-2026.pdf",
-   "bytes": 422619
+   "file": "docs/singapore/PN-148-2026.pdf"
   },
   {
    "title": "PORT MARINE NOTICE NO. 147 OF 2026 - MARINE SOIL INVESTIGATION AND SURVEY WORKS AT SOUTH OF TUAS VIEW EXTENSION, SINKI FAIRWAY AND TEMASEK FAIRWAY",
@@ -39,8 +66,7 @@
    "date": "2026-11-20",
    "sourceUrl": "https://www.mpa.gov.sg/media-centre/details/port-marine-notice-no-147-of-2026-marine-soil-investigation-and-survey-works-at-south-of-tuas-view-extension-sinki-fairway-and-temasek-fairway",
    "docUrl": "https://www.mpa.gov.sg/api/media/dfae4b83-9edf-45c4-8a35-ea3e33fbea93/pn26-147.pdf",
-   "file": "docs/singapore/PN-147-2026.pdf",
-   "bytes": 471891
+   "file": "docs/singapore/PN-147-2026.pdf"
   },
   {
    "title": "PORT MARINE NOTICE NO. 146 OF 2026 - SCHEDULED MAINTENANCE FOR ICA SYSTEM (24 NOV 2026)",
@@ -49,8 +75,7 @@
    "date": "2026-11-19",
    "sourceUrl": "https://www.mpa.gov.sg/media-centre/details/port-marine-notice-no-146-of-2026-scheduled-maintenance-for-ica-system-24-nov-2026",
    "docUrl": "https://www.mpa.gov.sg/api/media/d95ee2b3-e743-4af0-a291-c8c0554aee30/pn26-146.pdf",
-   "file": "docs/singapore/PN-146-2026.pdf",
-   "bytes": 143417
+   "file": "docs/singapore/PN-146-2026.pdf"
   },
   {
    "title": "PORT MARINE NOTICE NO. 145 OF 2026 - ANCHORING OF VESSELS AT CHANGI EAST DEPOSITION AREA (CEDA)",
@@ -59,8 +84,7 @@
    "date": "2026-11-19",
    "sourceUrl": "https://www.mpa.gov.sg/media-centre/details/port-marine-notice-no-145-of-2026-anchoring-of-vessels-at-changi-east-deposition-area-ceda",
    "docUrl": "https://www.mpa.gov.sg/api/media/b9391bdf-7e0c-4cdd-a093-4c3156ca86ba/pn145-26.pdf",
-   "file": "docs/singapore/PN-145-2026.pdf",
-   "bytes": 341430
+   "file": "docs/singapore/PN-145-2026.pdf"
   },
   {
    "title": "PORT MARINE NOTICE NO. 144 OF 2026 - DREDGING WORKS AT OMLUB JETTY/ EXXONMOBIL",
@@ -69,8 +93,7 @@
    "date": "2026-11-17",
    "sourceUrl": "https://www.mpa.gov.sg/media-centre/details/port-marine-notice-no-144-of-2026-dredging-works-at-omlub-jetty-exxonmobil",
    "docUrl": "https://www.mpa.gov.sg/api/media/851d51ce-eb59-427d-a333-14ec7dcb23a1/pn144-26.pdf",
-   "file": "docs/singapore/PN-144-2026.pdf",
-   "bytes": 228345
+   "file": "docs/singapore/PN-144-2026.pdf"
   },
   {
    "title": "PORT MARINE CIRCULAR NO. 12 OF 2026 - EARLY ADOPTER SCHEME FOR ELECTRIC HARBOUR CRAFT (EASE)",
@@ -79,8 +102,7 @@
    "date": "2026-11-17",
    "sourceUrl": "https://www.mpa.gov.sg/media-centre/details/port-marine-circular-no-12-of-2026-early-adopter-scheme-for-electric-harbour-craft-ease",
    "docUrl": "https://www.mpa.gov.sg/api/media/fe8684fc-ab98-419c-81cb-226bacabf3c4/pc26-12.pdf",
-   "file": "docs/singapore/PC-12-2026.pdf",
-   "bytes": 171196
+   "file": "docs/singapore/PC-12-2026.pdf"
   },
   {
    "title": "PORT MARINE NOTICE NO. 143 OF 2026 - COASTAL DEVELOPMENT PROJECT AND TEMPORARY HOLDING AREA AT NORTHERN COAST OF WOODLANDS",
@@ -88,7 +110,7 @@
    "docType": "Marine Notice",
    "date": "2026-11-12",
    "sourceUrl": "https://www.mpa.gov.sg/media-centre/details/port-marine-notice-no-143-of-2026-coastal-development-project-and-temporary-holding-area-at-northern-coast-of-woodlands",
-   "docUrl": "https://www.mpa.gov.sg/api/media/e273d579-0067-49cd-861d-9fdcfdc132f1/pn26-143.pdf",
+   "docUrl": "https://www.mpa.gov.sg/api/media/3b6a4767-b4f0-469d-af35-c79fcfdce07a/pn26-143.pdf",
    "file": "docs/singapore/PN-143-2026.pdf"
   },
   {
@@ -169,7 +191,7 @@
    "docType": "Marine Notice",
    "date": "2026-10-02",
    "sourceUrl": "https://www.mpa.gov.sg/media-centre/details/port-marine-notice-no-130-of-2026-construction-of-containment-bunds-at-tuas-view-extension",
-   "docUrl": "https://www.mpa.gov.sg/api/media/2c8ec943-425a-4be2-ae53-53cd912d29f0/pn26-130.pdf",
+   "docUrl": "https://www.mpa.gov.sg/api/media/da1280ce-1acd-498f-a29d-e31ed4b188fb/pn26-130.pdf",
    "file": "docs/singapore/PN-130-2026.pdf"
   },
   {
@@ -223,7 +245,7 @@
    "docType": "Marine Notice",
    "date": "2026-09-24",
    "sourceUrl": "https://www.mpa.gov.sg/media-centre/details/port-marine-notice-no-123-of-2026-transport-of-sand-material-at-tuas-view-extension",
-   "docUrl": "https://www.mpa.gov.sg/api/media/3e9efae9-66c6-4bcf-a555-8b3a41c9a273/pn123-26.pdf",
+   "docUrl": "https://www.mpa.gov.sg/api/media/9a6f8821-388e-4173-a7b5-bdf6b289fd97/pn26-123.pdf",
    "file": "docs/singapore/PN-123-2026.pdf"
   },
   {
