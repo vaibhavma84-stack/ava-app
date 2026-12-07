@@ -1,7 +1,29 @@
 {
  "administration": "MCA",
- "fetched": "2026-11-30",
+ "fetched": "2026-12-07",
  "notices": [
+  {
+   "title": "MIN 690: Guidance on the MCA Oral Examination Booking, the Issue of Notices of Eligibility (NOEs) and the Online Oral Examination Processes - Amendment 6",
+   "refNo": "MIN 690",
+   "docType": "MIN (Marine Information Note)",
+   "date": "2026-12-04",
+   "sourceUrl": "https://www.gov.uk/government/publications/min-690-guidance-on-the-mca-oral-examination-booking-the-issue-of-notices-of-eligibility-noes-and-the-online-oral-examination-processes"
+  },
+  {
+   "title": "MGN 661 (M+F) Navigation - safe and responsible anchoring and fishing practices",
+   "refNo": "MGN 661 (M+F)",
+   "docType": "MGN (Marine Guidance Note)",
+   "date": "2026-12-03",
+   "sourceUrl": "https://www.gov.uk/government/publications/mgn-661-mf-navigation-safe-and-responsible-anchoring-and-fishing-practices",
+   "file": "docs/mca/MGN-661-M-F.txt"
+  },
+  {
+   "title": "MIN 732 (M+F) Amendment 3 guidance for shipowners, fishing vessel owners, seafarers and fishers affected by the conflict in the Middle East",
+   "refNo": "MIN 732 (M+F)",
+   "docType": "MIN (Marine Information Note)",
+   "date": "2026-11-30",
+   "sourceUrl": "https://www.gov.uk/government/publications/min-732-mf-amendment-3-guidance-for-shipowners-fishing-vessel-owners-seafarers-and-fishers-affected-by-the-conflict-in-the-middle-east"
+  },
   {
    "title": "MGN 608 Amendment 1 (M+F) Radio Survey Service: Authorisation",
    "refNo": "MGN 608",
@@ -119,13 +141,6 @@
    "sourceUrl": "https://www.gov.uk/government/publications/min-720-m-amendment-1-transforming-seafarer-training-the-uks-modernised-officer-qualifications-syllabus"
   },
   {
-   "title": "MIN 732 (M+F) Amendment 3 guidance for shipowners, fishing vessel owners, seafarers and fishers affected by the conflict in the Middle East",
-   "refNo": "MIN 732 (M+F)",
-   "docType": "MIN (Marine Information Note)",
-   "date": "2026-09-30",
-   "sourceUrl": "https://www.gov.uk/government/publications/min-732-mf-amendment-3-guidance-for-shipowners-fishing-vessel-owners-seafarers-and-fishers-affected-by-the-conflict-in-the-middle-east"
-  },
-  {
    "title": "MGN 652 (M+F) Amendment 1 infectious disease at sea",
    "refNo": "MGN 652 (M+F)",
    "docType": "MGN (Marine Guidance Note)",
@@ -162,13 +177,6 @@
    "date": "2026-08-28",
    "sourceUrl": "https://www.gov.uk/government/publications/msn-1905-mf-amendment-5-ships-medical-stores",
    "file": "docs/mca/MSN-1905-M-F.pdf"
-  },
-  {
-   "title": "MIN 655 Amendment 1 (M+F) new-style certificates for UK seafarers and those working onboard UK ships",
-   "refNo": "MIN 655",
-   "docType": "MIN (Marine Information Note)",
-   "date": "2026-08-24",
-   "sourceUrl": "https://www.gov.uk/government/publications/min-655-amendment-1-mf-new-style-certificates-for-uk-seafarers-and-those-working-onboard-uk-ships"
   },
   {
    "title": "MGN 381 (M + F) Amendment 1: Survey and Certification Requirements for Merchant Shipping (Prevention of Air Pollution from Ships) Regulations 2008 as amended",
@@ -254,13 +262,6 @@
    "docType": "MIN (Marine Information Note)",
    "date": "2026-05-28",
    "sourceUrl": "https://www.gov.uk/government/publications/min-735-m-cs-sl3-ws3-ideas-connected-ltd-lifejacket-lights"
-  },
-  {
-   "title": "MIN 690: Guidance on the MCA Oral Examination Booking, the Issue of Notices of Eligibility (NOEs) and the Online Oral Examination Processes - Amendment 6",
-   "refNo": "MIN 690",
-   "docType": "MIN (Marine Information Note)",
-   "date": "2026-05-13",
-   "sourceUrl": "https://www.gov.uk/government/publications/min-690-guidance-on-the-mca-oral-examination-booking-the-issue-of-notices-of-eligibility-noes-and-the-online-oral-examination-processes"
   },
   {
    "title": "MIN 653 (M) Deck Oral Exam Syllabus - Amendment 1",
@@ -1892,14 +1893,6 @@
    "file": "docs/mca/MGN-679.pdf"
   },
   {
-   "title": "MSN 1846 (M) MLC 2006 food and catering ship's cooks and catering staff",
-   "refNo": "MSN 1846 (M)",
-   "docType": "MSN (Merchant Shipping Notice)",
-   "date": "2022-11-18",
-   "sourceUrl": "https://www.gov.uk/government/publications/msn-1846-m-mlc-2006-food-and-catering-ships-cooks-and-catering-staff",
-   "file": "docs/mca/MSN-1846-M.pdf"
-  },
-  {
    "title": "MSN 1848 (M) Maritime labour convention survey and certification of UK ships",
    "refNo": "MSN 1848 (M)",
    "docType": "MSN (Merchant Shipping Notice)",
@@ -2110,14 +2103,6 @@
    "date": "2021-12-06",
    "sourceUrl": "https://www.gov.uk/government/publications/msn-1903-m-the-global-maritime-distress-and-safety-system-gmdss-ship-requirements",
    "file": "docs/mca/MSN-1903-M.txt"
-  },
-  {
-   "title": "MGN 661 (M+F) Navigation - safe and responsible anchoring and fishing practices",
-   "refNo": "MGN 661 (M+F)",
-   "docType": "MGN (Marine Guidance Note)",
-   "date": "2021-12-01",
-   "sourceUrl": "https://www.gov.uk/government/publications/mgn-661-mf-navigation-safe-and-responsible-anchoring-and-fishing-practices",
-   "file": "docs/mca/MGN-661-M-F.txt"
   },
   {
    "title": "MSN 1829 (M) Ship to ship transfer regulations 2020",
