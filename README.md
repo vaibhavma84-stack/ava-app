@@ -135,6 +135,39 @@ needs, and the Sea Time tab counts the days at sea in the current tax year,
 plus what your current and planned contracts will add before it ends. Travel
 days to and from the ship are not included.
 
+## SIRE 2.0
+
+A third installable app, served from `/sire/`, for getting ready for SIRE 2.0
+inspections and logging them.
+
+- **The Question Library, word for word.** Load your copy of OCIMF's SIRE 2.0
+  Question Library (Part 1, Part 2, or both) as a PDF, or paste its text. It is
+  read on the phone and kept exactly as written, cut into lines: the question,
+  the short question, vessel types, ROVIQ sequence, publications, objective,
+  industry and inspection guidance, suggested inspector actions, expected
+  evidence and the potential grounds for a negative observation. The questions
+  are OCIMF's and are not shipped with the app or kept in this repository.
+- **A checklist.** Every line has a tick box and its own note, and each question
+  has a *Ready for inspection* flag and a note of its own. Chapters show how
+  much is ticked; filters show what is not started, in progress, ready or noted.
+- **Vessel type.** Settings → *Show questions for* hides the questions not asked
+  of an Oil, Chemical, LPG or LNG carrier.
+- **New editions.** Loading a newer Question Library replaces the questions and
+  keeps every tick and note. A note on a line that was reworded is kept under
+  *From an earlier edition* on its question.
+- **Inspections.** Date, vessel, port, inspector and company, then each question
+  asked with its outcome (no observation, negative or positive), the category of
+  a negative observation (Human, Process or Hardware), the observation as written
+  and your notes. Shares as text or CSV.
+- **Search** covers question numbers, every line and every note.
+- **Backup** is a JSON file through the share sheet; restoring never overwrites
+  a tick or note made since.
+
+Nothing leaves the phone. `npm run test:sire` checks the parser on an invented
+sample laid out like the Question Library, then drives the app in Chromium:
+loading a PDF, ticking, notes, a reworded line, the vessel filter, search, an
+inspection and opening offline.
+
 ## Backup reminder
 
 With the only copy on the phone, AVA reminds you to back up when nothing has

@@ -5,15 +5,16 @@
   "description": "Offline-first personal data organizer for merchant navy officers",
   "scripts": {
     "start": "python3 -m http.server 8080",
-    "test": "node tools/stamp-version.mjs && node tests/calendar.test.mjs && node tests/seatime.test.mjs && node tests/tools.test.mjs && node tests/records.test.mjs && node tests/update.test.mjs && node tests/mirror.test.mjs && node tests/smoke.mjs && node tests/library.test.mjs",
+    "test": "node tools/stamp-version.mjs && node tests/calendar.test.mjs && node tests/seatime.test.mjs && node tests/tools.test.mjs && node tests/records.test.mjs && node tests/update.test.mjs && node tests/mirror.test.mjs && node tests/smoke.mjs && node tests/library.test.mjs && node tests/sire.test.mjs",
     "test:library": "node tests/library.test.mjs",
     "test:unit": "node tests/calendar.test.mjs && node tests/seatime.test.mjs && node tests/tools.test.mjs && node tests/records.test.mjs",
     "test:shots": "node tests/smoke.mjs --shots",
-    "icons": "node tools/make-icons.mjs && node tools/make-library-icons.mjs",
+    "icons": "node tools/make-icons.mjs && node tools/make-library-icons.mjs && node tools/make-sire-icons.mjs",
     "test:mirror": "node tests/mirror.test.mjs",
     "mirror": "node tools/mirror-notices.mjs",
     "stamp": "node tools/stamp-version.mjs",
     "vendor:anthropic": "node tools/vendor-anthropic.mjs",
-    "vendor:pdflib": "node tools/vendor-pdflib.mjs"
+    "vendor:pdflib": "node tools/vendor-pdflib.mjs",
+    "test:sire": "node tests/sire.test.mjs"
   }
 }

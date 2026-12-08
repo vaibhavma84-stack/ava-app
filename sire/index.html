@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SIRE 2.0</title>
+<meta name="description" content="The SIRE 2.0 Question Library as a checklist, with a note on every line, and a log of inspections. Kept on the device.">
+<meta name="theme-color" content="#070809">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="SIRE 2.0">
+<meta name="color-scheme" content="dark">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<section id="app" class="app" hidden>
+  <header class="topbar">
+    <div class="topbar-row">
+      <button class="icon-btn" id="backBtn" aria-label="Back" hidden>&#8249;</button>
+      <h1 class="brand" id="screenTitle">SIRE 2.0</h1>
+      <button class="icon-btn" id="inspBtn" aria-label="Inspections">&#9776;</button>
+      <button class="icon-btn" id="settingsBtn" aria-label="Settings">&#9881;</button>
+    </div>
+    <div class="searchwrap" id="searchwrap">
+      <input type="search" id="search" class="search" placeholder="Search questions, lines and notes"
+             enterkeyhint="search" autocomplete="off">
+    </div>
+  </header>
+  <main class="body" id="body" tabindex="-1"></main>
+</section>
+
+<div id="toast" class="toast" hidden></div>
+<input type="file" id="pdfPicker" accept="application/pdf,.pdf" multiple hidden>
+<input type="file" id="backupPicker" accept="application/json,.json" hidden>
+
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

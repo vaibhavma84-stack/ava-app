@@ -60,6 +60,11 @@ jobs:
           node tools/stamp-version.mjs
           cp library/index.html library/manifest.webmanifest library/sw.js library/version.json _site/library/
           cp -r library/css library/js library/fonts library/icons _site/library/
+          # SIRE 2.0 is a third installable app, served from /sire/. It
+          # borrows PDF.js from vendor/, staged above.
+          mkdir -p _site/sire
+          cp sire/index.html sire/manifest.webmanifest sire/sw.js _site/sire/
+          cp -r sire/css sire/js sire/fonts sire/icons _site/sire/
           # The mirrored catalogues, read by a scheduled job because the
           # administrations that publish them refuse the app directly.
           [ -d library/data ] && cp -r library/data _site/library/ || true
@@ -70,7 +75,7 @@ jobs:
           # nothing new goes green exactly like one that works. Name the files
           # the apps cannot do without and fail loudly if one is missing.
           missing=
-          for f in index.html reset.html sw.js library/index.html library/sw.js library/version.json; do
+          for f in index.html reset.html sw.js library/index.html library/sw.js library/version.json sire/index.html sire/sw.js; do
             [ -f "_site/$f" ] || missing="$missing $f"
           done
           if [ -n "$missing" ]; then
