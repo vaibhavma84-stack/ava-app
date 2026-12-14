@@ -1,14 +1,30 @@
 {
  "administration": "Panama",
- "fetched": "2026-12-07",
+ "fetched": "2026-12-14",
  "notices": [
   {
-   "title": "MMC 359 – 20 11 2026",
+   "title": "MMC 359 20 11 2026",
    "refNo": "MMC 359",
    "docType": "Merchant Marine Circular",
-   "date": "2026-12-01",
-   "sourceUrl": "https://www.panamashipregistry.com/wp-content/uploads/2026/12/MMC-359-20-11-2026.pdf",
+   "date": "2026-12-11",
+   "sourceUrl": "https://www.panamashipregistry.com/wp-content/uploads/2026/12/MMC-359-20-11-2026-1.pdf",
    "file": "docs/panama/MMC-359.pdf"
+  },
+  {
+   "title": "MMN 11 2024 – PRE CHECK – 3 12 2026",
+   "refNo": "MMN 11-2024",
+   "docType": "MMN (Merchant Marine Notice)",
+   "date": "2026-12-11",
+   "sourceUrl": "https://www.panamashipregistry.com/wp-content/uploads/2026/12/MMN-11-2024-PRE-CHECK-3-12-2026.pdf",
+   "file": "docs/panama/MMN-11-2024.pdf"
+  },
+  {
+   "title": "MMN 09 2024 – 09 08 2024 – BWMC D 2",
+   "refNo": "MMN 09-2024",
+   "docType": "MMN (Merchant Marine Notice)",
+   "date": "2026-12-11",
+   "sourceUrl": "https://www.panamashipregistry.com/wp-content/uploads/2026/12/MMN-09-2024-09-08-2024-BWMC-D-2.pdf",
+   "file": "docs/panama/MMN-09-2024.pdf"
   },
   {
    "title": "MMN 304 – Reference and contact update – 23 03 2022",
@@ -16,8 +32,7 @@
    "docType": "MMN (Merchant Marine Notice)",
    "date": "2026-12-01",
    "sourceUrl": "https://www.panamashipregistry.com/wp-content/uploads/2026/12/MMN-304-Reference-and-contact-update-23-03-2022.pdf",
-   "file": "docs/panama/MMN-304.pdf",
-   "bytes": 417462
+   "file": "docs/panama/MMN-304.pdf"
   },
   {
    "title": "MMC 136 – RO – 23 11 2026 – rev",
@@ -218,22 +233,6 @@
    "docUrl": "https://www.panamashipregistry.com/wp-content/uploads/2026/06/MMN-11-2026-Appeals-on-Port-State-Control-PSC-NEW.pdf",
    "listedOn": "/segumar/merchant-marine-circulars/marine-notices/",
    "file": "docs/panama/MMN-11-2026.pdf"
-  },
-  {
-   "title": "MMN 11 2024 – PRE CHECK – 21 05 2026",
-   "refNo": "MMN 11-2024",
-   "docType": "MMN (Merchant Marine Notice)",
-   "date": "2026-05-21",
-   "sourceUrl": "https://www.panamashipregistry.com/wp-content/uploads/2026/05/MMN-11-2024-PRE-CHECK-21-05-2026.pdf",
-   "file": "docs/panama/MMN-11-2024.pdf"
-  },
-  {
-   "title": "MMN 09 2024 – 09 08 2024 – BWMC D 2",
-   "refNo": "MMN 09-2024",
-   "docType": "MMN (Merchant Marine Notice)",
-   "date": "2026-05-21",
-   "sourceUrl": "https://www.panamashipregistry.com/wp-content/uploads/2026/05/MMN-09-2024-09-08-2024-BWMC-D-2.pdf",
-   "file": "docs/panama/MMN-09-2024.pdf"
   },
   {
    "title": "MMN 10 2026 – FLAG STATE INSPECTORS CANCELLED – 14 04 2026",

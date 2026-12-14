@@ -1,7 +1,37 @@
 {
  "administration": "Singapore",
- "fetched": "2026-12-07",
+ "fetched": "2026-12-14",
  "notices": [
+  {
+   "title": "PORT MARINE NOTICE NO. 158 OF 2026 - MARINE PILING WORKS FOR FLOATING DATA CENTRE MODULE (FDCM) PROJECT TRITON AT LOYANG OFFSHORE SUPPLY BASE LOYANG CRESCENT",
+   "refNo": "PN 158/2026",
+   "docType": "Marine Notice",
+   "date": "2026-12-14",
+   "sourceUrl": "https://www.mpa.gov.sg/media-centre/details/port-marine-notice-no-158-of-2026-marine-piling-works-for-floating-data-centre-module-fdcm-project-triton-at-loyang-offshore-supply-base-loyang-crescent",
+   "docUrl": "https://www.mpa.gov.sg/api/media/6336161a-1ddf-4ec3-b3a8-83f63f9d4dd2/pn26-158.pdf",
+   "file": "docs/singapore/PN-158-2026.pdf",
+   "bytes": 266699
+  },
+  {
+   "title": "PORT MARINE NOTICE NO. 157 OF 2026 - DREDGING, DUMPING, MARINE CONSTRUCTION AND PILING WORKS FOR THE 2ND SINGAPORE LNG TERMINAL AT JURONG PORT (J13, J14 AND J15), PULAU DAMAR LAUT",
+   "refNo": "PN 157/2026",
+   "docType": "Marine Notice",
+   "date": "2026-12-10",
+   "sourceUrl": "https://www.mpa.gov.sg/media-centre/details/port-marine-notice-no-157-of-2026-dredging-dumping-marine-construction-and-piling-works-for-the-2nd-singapore-lng-terminal-at-jurong-port-j13-j14-and-j15-pulau-damar-laut",
+   "docUrl": "https://www.mpa.gov.sg/api/media/48bbefc5-f043-4c03-9ab8-606b8189d5bf/pn26-157.pdf",
+   "file": "docs/singapore/PN-157-2026.pdf",
+   "bytes": 329683
+  },
+  {
+   "title": "PORT MARINE NOTICE NO. 156 OF 2026 - PULAU UBIN SHORELINE AND MANGROVE RESTORATION WORKS",
+   "refNo": "PN 156/2026",
+   "docType": "Marine Notice",
+   "date": "2026-12-10",
+   "sourceUrl": "https://www.mpa.gov.sg/media-centre/details/port-marine-notice-no-156-of-2026-pulau-ubin-shoreline-and-mangrove-restoration-works",
+   "docUrl": "https://www.mpa.gov.sg/api/media/310eef81-2585-407d-831d-421ac4136cb1/pn26-156.pdf",
+   "file": "docs/singapore/PN-156-2026.pdf",
+   "bytes": 286617
+  },
   {
    "title": "PORT MARINE NOTICE NO. 155 OF 2026 - INSTALLATION OF COASTAL PROTECTION MEASURES ALONG THE EASTERN BASIN OF THE JURONG ISLAND ROAD LINK",
    "refNo": "PN 155/2026",
@@ -9,8 +39,7 @@
    "date": "2026-12-04",
    "sourceUrl": "https://www.mpa.gov.sg/media-centre/details/port-marine-notice-no-155-of-2026-installation-of-coastal-protection-measures-along-the-eastern-basin-of-the-jurong-island-road-link",
    "docUrl": "https://www.mpa.gov.sg/api/media/374a1964-5beb-4f55-ab1a-f45967bcc961/pn26-155.pdf",
-   "file": "docs/singapore/PN-155-2026.pdf",
-   "bytes": 301829
+   "file": "docs/singapore/PN-155-2026.pdf"
   },
   {
    "title": "PORT MARINE NOTICE NO. 154 OF 2026 - MARINE SOIL INVESTIGATION WORKS AT JURONG ISLAND OFF ADVARIO HELIOS JETTY 1, 2 AND 3",
@@ -19,8 +48,7 @@
    "date": "2026-12-02",
    "sourceUrl": "https://www.mpa.gov.sg/media-centre/details/port-marine-notice-no-154-of-2026-marine-soil-investigation-works-at-jurong-island-off-advario-helios-jetty-1-2-and-3",
    "docUrl": "https://www.mpa.gov.sg/api/media/ef258b08-13dc-431c-9461-be5aa34c5cf5/pn26-154.pdf",
-   "file": "docs/singapore/PN-154-2026.pdf",
-   "bytes": 505230
+   "file": "docs/singapore/PN-154-2026.pdf"
   },
   {
    "title": "PORT MARINE NOTICE NO. 153 OF 2026 - SCHEDULED MAINTENANCE FOR ICA SYSTEM (09 DEC 2026)",

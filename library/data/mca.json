@@ -1,7 +1,16 @@
 {
  "administration": "MCA",
- "fetched": "2026-12-07",
+ "fetched": "2026-12-14",
  "notices": [
+  {
+   "title": "MGN 722 M+F Guidance on towing requirements for offshore floating structures (excluding oil and gas infrastructure)",
+   "refNo": "MGN 722",
+   "docType": "MGN (Marine Guidance Note)",
+   "date": "2026-12-07",
+   "sourceUrl": "https://www.gov.uk/government/publications/mgn-722-mf-guidance-on-towing-requirements-for-offshore-floating-structures-excluding-oil-and-gas-infrastructure",
+   "file": "docs/mca/MGN-722.pdf",
+   "bytes": 218127
+  },
   {
    "title": "MIN 690: Guidance on the MCA Oral Examination Booking, the Issue of Notices of Eligibility (NOEs) and the Online Oral Examination Processes - Amendment 6",
    "refNo": "MIN 690",
@@ -402,14 +411,6 @@
    "date": "2026-02-03",
    "sourceUrl": "https://www.gov.uk/government/publications/mgn-413-f-amendment-3-voluntary-code-of-practice-for-employment-of-non-european-economic-area-eea-fishing-crew",
    "file": "docs/mca/MGN-413-F.txt"
-  },
-  {
-   "title": "MGN 474 (M) Amendment 1 retention of crew agreements where appropriate",
-   "refNo": "MGN 474 (M)",
-   "docType": "MGN (Marine Guidance Note)",
-   "date": "2026-01-29",
-   "sourceUrl": "https://www.gov.uk/government/publications/mgn-474-m-amendment-1-retention-of-crew-agreements-where-appropriate",
-   "file": "docs/mca/MGN-474-M.txt"
   },
   {
    "title": "MGN 585 (F) Amendment 1 ILO work in fishing convention, payment of fishermen",
