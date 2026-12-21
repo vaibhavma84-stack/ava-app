@@ -1,15 +1,22 @@
 {
  "administration": "MCA",
- "fetched": "2026-12-14",
+ "fetched": "2026-12-21",
  "notices": [
+  {
+   "title": "MGN 375 (M+F) Amendment 2 Maritime safety information",
+   "refNo": "MGN 375 (M+F)",
+   "docType": "MGN (Marine Guidance Note)",
+   "date": "2026-12-18",
+   "sourceUrl": "https://www.gov.uk/government/publications/mgn-375-mf-amendment-2-maritime-safety-information",
+   "file": "docs/mca/MGN-375-M-F.txt"
+  },
   {
    "title": "MGN 722 M+F Guidance on towing requirements for offshore floating structures (excluding oil and gas infrastructure)",
    "refNo": "MGN 722",
    "docType": "MGN (Marine Guidance Note)",
    "date": "2026-12-07",
    "sourceUrl": "https://www.gov.uk/government/publications/mgn-722-mf-guidance-on-towing-requirements-for-offshore-floating-structures-excluding-oil-and-gas-infrastructure",
-   "file": "docs/mca/MGN-722.pdf",
-   "bytes": 218127
+   "file": "docs/mca/MGN-722.pdf"
   },
   {
    "title": "MIN 690: Guidance on the MCA Oral Examination Booking, the Issue of Notices of Eligibility (NOEs) and the Online Oral Examination Processes - Amendment 6",
@@ -1831,14 +1838,6 @@
    "date": "2022-12-19",
    "sourceUrl": "https://www.gov.uk/government/publications/msn-1868-m-amendment-1-uk-requirements-for-safe-manning-and-watchkeeping",
    "file": "docs/mca/MSN-1868-M.pdf"
-  },
-  {
-   "title": "MGN 375 (M+F) Maritime safety information Amendment 1",
-   "refNo": "MGN 375 (M+F)",
-   "docType": "MGN (Marine Guidance Note)",
-   "date": "2022-12-19",
-   "sourceUrl": "https://www.gov.uk/government/publications/mgn-375-mf-maritime-safety-information-amendment-1",
-   "file": "docs/mca/MGN-375-M-F.txt"
   },
   {
    "title": "MIN 511 (M) - Amendment 1 - Alternative Route for an Engineer Officer of the Watch (EOOW) Unlimited Certificate of Competency",

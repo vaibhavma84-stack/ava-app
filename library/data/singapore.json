@@ -1,7 +1,17 @@
 {
  "administration": "Singapore",
- "fetched": "2026-12-14",
+ "fetched": "2026-12-21",
  "notices": [
+  {
+   "title": "PORT MARINE NOTICE NO. 159 OF 2026 - REPAIR OF SINGAPORE FOOD AGENCY (SFA) REVETMENT AT ST. JOHN’S ISLAND",
+   "refNo": "PN 159/2026",
+   "docType": "Marine Notice",
+   "date": "2026-12-21",
+   "sourceUrl": "https://www.mpa.gov.sg/media-centre/details/port-marine-notice-no-159-of-2026-repair-of-singapore-food-agency-sfa-revetment-at-st-johns-island",
+   "docUrl": "https://www.mpa.gov.sg/api/media/95e0c3c0-9151-421d-84c8-f504551018fa/pn26-159.pdf",
+   "file": "docs/singapore/PN-159-2026.pdf",
+   "bytes": 244070
+  },
   {
    "title": "PORT MARINE NOTICE NO. 158 OF 2026 - MARINE PILING WORKS FOR FLOATING DATA CENTRE MODULE (FDCM) PROJECT TRITON AT LOYANG OFFSHORE SUPPLY BASE LOYANG CRESCENT",
    "refNo": "PN 158/2026",
@@ -9,8 +19,7 @@
    "date": "2026-12-14",
    "sourceUrl": "https://www.mpa.gov.sg/media-centre/details/port-marine-notice-no-158-of-2026-marine-piling-works-for-floating-data-centre-module-fdcm-project-triton-at-loyang-offshore-supply-base-loyang-crescent",
    "docUrl": "https://www.mpa.gov.sg/api/media/6336161a-1ddf-4ec3-b3a8-83f63f9d4dd2/pn26-158.pdf",
-   "file": "docs/singapore/PN-158-2026.pdf",
-   "bytes": 266699
+   "file": "docs/singapore/PN-158-2026.pdf"
   },
   {
    "title": "PORT MARINE NOTICE NO. 157 OF 2026 - DREDGING, DUMPING, MARINE CONSTRUCTION AND PILING WORKS FOR THE 2ND SINGAPORE LNG TERMINAL AT JURONG PORT (J13, J14 AND J15), PULAU DAMAR LAUT",
@@ -19,8 +28,7 @@
    "date": "2026-12-10",
    "sourceUrl": "https://www.mpa.gov.sg/media-centre/details/port-marine-notice-no-157-of-2026-dredging-dumping-marine-construction-and-piling-works-for-the-2nd-singapore-lng-terminal-at-jurong-port-j13-j14-and-j15-pulau-damar-laut",
    "docUrl": "https://www.mpa.gov.sg/api/media/48bbefc5-f043-4c03-9ab8-606b8189d5bf/pn26-157.pdf",
-   "file": "docs/singapore/PN-157-2026.pdf",
-   "bytes": 329683
+   "file": "docs/singapore/PN-157-2026.pdf"
   },
   {
    "title": "PORT MARINE NOTICE NO. 156 OF 2026 - PULAU UBIN SHORELINE AND MANGROVE RESTORATION WORKS",
@@ -29,8 +37,7 @@
    "date": "2026-12-10",
    "sourceUrl": "https://www.mpa.gov.sg/media-centre/details/port-marine-notice-no-156-of-2026-pulau-ubin-shoreline-and-mangrove-restoration-works",
    "docUrl": "https://www.mpa.gov.sg/api/media/310eef81-2585-407d-831d-421ac4136cb1/pn26-156.pdf",
-   "file": "docs/singapore/PN-156-2026.pdf",
-   "bytes": 286617
+   "file": "docs/singapore/PN-156-2026.pdf"
   },
   {
    "title": "PORT MARINE NOTICE NO. 155 OF 2026 - INSTALLATION OF COASTAL PROTECTION MEASURES ALONG THE EASTERN BASIN OF THE JURONG ISLAND ROAD LINK",
@@ -49,15 +56,6 @@
    "sourceUrl": "https://www.mpa.gov.sg/media-centre/details/port-marine-notice-no-154-of-2026-marine-soil-investigation-works-at-jurong-island-off-advario-helios-jetty-1-2-and-3",
    "docUrl": "https://www.mpa.gov.sg/api/media/ef258b08-13dc-431c-9461-be5aa34c5cf5/pn26-154.pdf",
    "file": "docs/singapore/PN-154-2026.pdf"
-  },
-  {
-   "title": "PORT MARINE NOTICE NO. 153 OF 2026 - SCHEDULED MAINTENANCE FOR ICA SYSTEM (09 DEC 2026)",
-   "refNo": "PN 153/2026",
-   "docType": "Marine Notice",
-   "date": "2026-11-30",
-   "sourceUrl": "https://www.mpa.gov.sg/media-centre/details/port-marine-notice-no-153-of-2026-scheduled-maintenance-for-ica-system-09-dec-2026",
-   "docUrl": "https://www.mpa.gov.sg/api/media/0358859d-4be5-4dbe-9797-ed2d655c1490/pn26-153.pdf",
-   "file": "docs/singapore/PN-153-2026.pdf"
   },
   {
    "title": "PORT MARINE NOTICE NO. 152 OF 2026 - DEPLOYMENT AND DEMOBILISATION OF UNDERWATER NOISE SENSOR",
@@ -128,7 +126,7 @@
    "docType": "Marine Notice",
    "date": "2026-11-17",
    "sourceUrl": "https://www.mpa.gov.sg/media-centre/details/port-marine-notice-no-144-of-2026-dredging-works-at-omlub-jetty-exxonmobil",
-   "docUrl": "https://www.mpa.gov.sg/api/media/851d51ce-eb59-427d-a333-14ec7dcb23a1/pn144-26.pdf",
+   "docUrl": "https://www.mpa.gov.sg/api/media/8f93f108-0ac6-41c7-92c8-8a8ca46bf8d6/PN26-144.pdf",
    "file": "docs/singapore/PN-144-2026.pdf"
   },
   {
@@ -146,7 +144,7 @@
    "docType": "Marine Notice",
    "date": "2026-11-12",
    "sourceUrl": "https://www.mpa.gov.sg/media-centre/details/port-marine-notice-no-143-of-2026-coastal-development-project-and-temporary-holding-area-at-northern-coast-of-woodlands",
-   "docUrl": "https://www.mpa.gov.sg/api/media/3b6a4767-b4f0-469d-af35-c79fcfdce07a/pn26-143.pdf",
+   "docUrl": "https://www.mpa.gov.sg/api/media/89e33d5d-ad13-4aab-ac58-8b090e7d3878/pn26-143.pdf",
    "file": "docs/singapore/PN-143-2026.pdf"
   },
   {
@@ -258,15 +256,6 @@
    "file": "docs/singapore/PN-127-2026.pdf"
   },
   {
-   "title": "PORT MARINE NOTICE NO. 126 of 2026 - SUBMARINE CABLE INSTALLATION WORKS ALONG TUAS SOUTH AND TRAFFIC SEPARATION SCHEME (TSS) WESTBOUND LANE",
-   "refNo": "PN 126/2026",
-   "docType": "Marine Notice",
-   "date": "2026-09-28",
-   "sourceUrl": "https://www.mpa.gov.sg/media-centre/details/port-marine-notice-no-126-of-2026-submarine-cable-installation-works-along-tuas-south-and-traffic-separation-scheme-tss-westbound-lane",
-   "docUrl": "https://www.mpa.gov.sg/api/media/aa72524c-98fa-481f-9eb8-65f839cf653f/pn26-126.pdf",
-   "file": "docs/singapore/PN-126-2026.pdf"
-  },
-  {
    "title": "PORT MARINE NOTICE NO. 125 of 2026 - DEMOLITION AND CONSTRUCTION OF BERTH AT JURONG PORT",
    "refNo": "PN 125/2026",
    "docType": "Marine Notice",
@@ -281,7 +270,7 @@
    "docType": "Marine Notice",
    "date": "2026-09-24",
    "sourceUrl": "https://www.mpa.gov.sg/media-centre/details/port-marine-notice-no-123-of-2026-transport-of-sand-material-at-tuas-view-extension",
-   "docUrl": "https://www.mpa.gov.sg/api/media/6cf4c314-1efb-464d-8601-f79b08799983/pn26-123.pdf",
+   "docUrl": "https://www.mpa.gov.sg/api/media/96716b54-07ae-45e9-9793-d533cff77ef8/pn26-123.pdf",
    "file": "docs/singapore/PN-123-2026.pdf"
   },
   {
@@ -483,15 +472,6 @@
    "file": "docs/singapore/PN-77-2026.pdf"
   },
   {
-   "title": "PORT MARINE NOTICE NO. 73 OF 2026 - BULK CARRIER OPERATIONS AT TUAS TERMINAL PHASE 2 PROJECT AREA",
-   "refNo": "PN 73/2026",
-   "docType": "Marine Notice",
-   "date": "2026-05-19",
-   "sourceUrl": "https://www.mpa.gov.sg/media-centre/details/port-marine-notice-no.-73-of-2026---bulk-carrier-operations-at-tuas-terminal-phase-2-project-area",
-   "docUrl": "https://www.mpa.gov.sg/api/media/c2f4e664-9345-42a7-b6d3-f6c1f9fc7594/pn26-73.pdf",
-   "file": "docs/singapore/PN-73-2026.pdf"
-  },
-  {
    "title": "PORT MARINE NOTICE NO. 70 OF 2026 - PULAU UBIN SHORELINE AND MANGROVE RESTORATION",
    "refNo": "PN 70/2026",
    "docType": "Marine Notice",
@@ -499,15 +479,6 @@
    "sourceUrl": "https://www.mpa.gov.sg/media-centre/details/port-marine-notice-no.-70-of-2026---pulau-ubin-shoreline-and-mangrove-restoration",
    "docUrl": "https://www.mpa.gov.sg/api/media/a082093d-6c21-4aec-9fbe-084822264721/pn70-26.pdf",
    "file": "docs/singapore/PN-70-2026.pdf"
-  },
-  {
-   "title": "PORT MARINE NOTICE NO. 66 OF 2026 - CLEARING OF SEABED FOR PROPOSED WATERFRONT DEVELOPMENT",
-   "refNo": "PN 66/2026",
-   "docType": "Marine Notice",
-   "date": "2026-05-11",
-   "sourceUrl": "https://www.mpa.gov.sg/media-centre/details/port-marine-notice-no.-66-of-2026---clearing-of-seabed-for-proposed-waterfront-development",
-   "docUrl": "https://www.mpa.gov.sg/api/media/c8c8a90b-fb81-4c5c-a28e-8775d3165aab/pn66-26.pdf",
-   "file": "docs/singapore/PN-66-2026.pdf"
   },
   {
    "title": "No. 5 of 2026 - REQUIREMENTS FOR SINGAPORE-REGISTERED PLEASURE CRAFT",
